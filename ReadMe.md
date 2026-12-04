@@ -137,3 +137,24 @@ Outputs to `results/`:
 | **BO solver** | TPESampler (multi-obj mode) | TPESampler (single-obj mode) |
 
 Both use the **same 10-parameter search space** and the **same TPESampler** BO algorithm.
+
+
+---
+
+## V2 Optimization Graphs
+
+### Optimization history: accuracy
+
+![Optimization history for trial accuracy](output_graphs_v2/optimization_history_accuracy.png)
+
+### Pareto fronts
+
+These pairwise plots compare latency, energy use, and accuracy.
+
+![Latency, energy, and accuracy Pareto projections](output_graphs_v2/pareto_fronts_2d.png)
+
+### Hyperparameter correlation
+
+This chart shows each numeric parameter's Pearson correlation with accuracy, used as a proxy for importance.
+
+![Parameter correlation with accuracy](output_graphs_v2/param_importances_proxy.png)
